@@ -1,0 +1,52 @@
+:root {
+  /* BACKGROUNDS */
+  --bg-base: #FFFFFF;
+  --bg-surface-1: #F8FAFC;
+  --bg-surface-2: #EFF6FF;
+  --bg-surface-3: #E6F1FB;
+
+  /* TEXT */
+  --text-primary: #0A0F1C;
+  --text-secondary: #111111;
+  --text-tertiary: #333333;
+  --text-accent: #185FA5;
+  --text-gold: #B45309;
+
+  /* BRAND */
+  --brand-blue: #185FA5;
+  --brand-navy: #042C53;
+  --brand-sky: #378ADD;
+  --brand-frost: #E6F1FB;
+  --brand-teal: #C5E1D7;
+  --brand-teal-light: #DED1B6;
+  --brand-teal-deep: #134E4A;
+  --brand-amber: #EF9F27;
+  --brand-amber-deep: #92400E;
+
+  /* BORDERS */
+  --border-default: 1px solid #E2E8F0;
+  --border-hover: 1px solid #185FA5;
+  --border-active: 2px solid #185FA5;
+
+  /* SHADOWS */
+  --shadow-card: 0 4px 24px rgba(24, 95, 165, 0.08);
+  --shadow-card-3d: 0 8px 32px rgba(24, 95, 165, 0.14), 0 2px 8px rgba(0, 0, 0, 0.06);
+  --shadow-hover: 0 16px 48px rgba(24, 95, 165, 0.18), 0 4px 12px rgba(0, 0, 0, 0.08);
+  --shadow-btn: 0 4px 14px rgba(24, 95, 165, 0.30);
+
+  /* TYPE FONTS */
+  --font-heading: 'Sora', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* EASING */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out-quart: cubic-bezier(0.76, 0, 0.24, 1);
+  --spring-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* TIMING */
+  --time-fast: 150ms;
+  --time-normal: 300ms;
+  --time-slow: 600ms;
+  --time-cinematic: 1200ms;
+}
